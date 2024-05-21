@@ -1,7 +1,7 @@
 ```
 Author: AS-HARI
-Branch: example-task
-Commit: a8e85530aae0442914d40d883405680f08bc3fc1
+Branch: homework1
+Commit: 1e3d5cc192af54d81fb2cd21bf28ac4589d685c6
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
